@@ -1,0 +1,1 @@
+# Golden Hour Outdoor Living\n\nDeploy to Vercel after pushing to GitHub.

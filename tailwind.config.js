@@ -1,0 +1,1 @@
+/** @type {import("tailwindcss").Config} */\nmodule.exports={content:["./pages/**/*.{js,jsx}"],theme:{extend:{}},plugins:[],};
